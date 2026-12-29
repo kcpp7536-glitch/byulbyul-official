@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kcpp7536-glitch.github.io/byulbyul-official/sitemap.xml
